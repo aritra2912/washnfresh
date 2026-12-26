@@ -1,0 +1,14 @@
+name = "washnfresh"
+main = "src/index.ts"
+compatibility_date = "2025-04-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "washnfresh-db"
+# Replace with the ID returned by: npx wrangler d1 create washnfresh-db
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
+
+[triggers]
+# Daily privacy clean-up at 03:15 UTC
+crons = ["15 3 * * *"]

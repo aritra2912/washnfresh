@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Secrets & local environment
+.dev.vars
+.env
+.env.local
+.env.*.local
+
+# Cloudflare / Wrangler local state & builds
+.wrangler/
+dist/
+
+# Database exports & dumps (never commit real customer data)
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+backup*.sql
+exports/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

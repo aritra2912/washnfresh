@@ -1,0 +1,5 @@
+# Copy to .dev.vars for local Wrangler development.
+# Generate a strong random key (at least 32 chars), e.g.:
+#   node -e "console.log(require('crypto').randomBytes(32).toString('base64url'))"
+# In production, set with: npx wrangler secret put STAFF_ACCESS_KEY
+STAFF_ACCESS_KEY=replace-with-long-random-access-key
